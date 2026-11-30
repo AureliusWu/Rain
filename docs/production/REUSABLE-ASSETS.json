@@ -4168,7 +4168,7 @@
           "role": "recipe",
           "path": "tools/build/web.py",
           "encoding": "text-lf",
-          "sha256": "b758a8bf152a37a1ba2db6a391293a72efaf9bfc5b9b52988e7d149bde516740"
+          "sha256": "be5af0e2db0fd3068c712b2d572bbcb4f1a2130f1953e03bc83cd59910d3dd23"
         },
         {
           "role": "recipe",
