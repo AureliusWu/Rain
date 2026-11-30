@@ -57,6 +57,18 @@ def add_pwa(destination: Path, version: str) -> dict:
       </form>
     </aside>
     <p id="orientationHint" role="status">请横屏阅读，画面与文字会更清晰</p>
+    <style>
+      #statusDiv, #inputDiv {
+        box-sizing: border-box;
+        width: min(100%, max(50%, 360px));
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      #inputDiv input {
+        box-sizing: border-box;
+        max-width: 100%;
+      }
+    </style>
     <style>#pwaControls{position:fixed;right:8px;top:8px;z-index:30;font:12px sans-serif;color:#d9eff4;background:#112b36dd;padding:6px 9px;border-radius:6px;max-width:70vw}#offlineProgress{display:block;margin-top:3px}#retryOffline{margin-left:8px;color:#fff;background:#234552;border:1px solid #91d4e0;border-radius:4px;cursor:pointer}#installPwa{margin-left:8px;border:1px solid #91d4e0;border-radius:4px;color:#fff;background:#234552;cursor:pointer}#pwaControls:focus-within{outline:2px solid #91d4e0}#orientationHint{display:none}@media(max-width:760px) and (orientation:portrait){#orientationHint{display:block;position:fixed;bottom:24px;left:16px;right:16px;margin:0;text-align:center;z-index:30;font:14px sans-serif;color:#d9eff4}}</style>
     <style>#historySearchControls[hidden]{display:none}#historySearchControls{display:grid;gap:6px;margin-top:8px;max-width:280px}#historyQuery{box-sizing:border-box;min-width:0;width:100%;font:16px sans-serif;color:#e3edf1;background:#142d3c;border:1px solid #91d4e0;border-radius:4px;padding:8px}#historyQueryClear{justify-self:start;padding:6px 8px;color:#e3edf1;background:#20404e;border:1px solid #91d4e0;border-radius:4px}</style>
     <style>@font-face{font-family:RainInterface;src:url("./ui-font.woff2") format("woff2");font-display:swap}#pwaControls,#historyQuery,#historyQueryClear{font-family:RainInterface,sans-serif}</style>

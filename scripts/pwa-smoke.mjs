@@ -149,15 +149,17 @@ try {
     checks.push('native history search remains usable during a real offline session');
     checks.push('offline reload boots complete native WASM and starts narrative');
     await context.setOffline(false);
-    for (const size of [{width:412,height:915},{width:568,height:320},{width:844,height:390}]) {
+    for (const size of [{width:320,height:568},{width:412,height:915},{width:568,height:320},{width:844,height:390}]) {
         await page.setViewportSize(size);
         await page.reload({waitUntil:'domcontentloaded'});
         await page.waitForFunction(()=>!document.getElementById('presplash'),null,{timeout:120000});
         assert.equal(await get(page,'config.version'),expectedVersion);
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth),
+            `${size.width}x${size.height} must fit the web shell`);
         assert.equal(await page.locator('#orientationHint').isVisible(),size.height>size.width);
         screenshots.push(await shot(page,`${size.width}x${size.height}`));
     }
-    checks.push('412x915, 568x320 and 844x390 native display boots');
+    checks.push('320x568, 412x915, 568x320 and 844x390 native display boots without horizontal overflow');
     await page.setViewportSize({width:1440,height:900});
     await boot(page,'/Rain/');
     await startNarrative(page);
