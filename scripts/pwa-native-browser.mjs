@@ -5,6 +5,8 @@ import fs from 'node:fs/promises';
 const story=JSON.parse(await fs.readFile(new URL('../game/data/story.json',import.meta.url),'utf8'));
 const firstLine=story.nodes.find(node=>node.id==='p00_entry').lines[0].text;
 export const visibleNarration='renpy.get_screen("say") and renpy.get_screen("say").scope.get("what")';
+const touchContexts = new WeakSet();
+export function useTouchInput(context) { touchContexts.add(context); }
 
 export const get = async (page, expression) => Promise.race([
     // The official command bridge uses btoa; Python string escapes keep
@@ -23,7 +25,7 @@ export async function clickVirtual(page, x, y) {
     const box = await page.locator('#canvas').boundingBox();
     const scale = Math.min(box.width/1920, box.height/1080);
     const target = [box.x+(box.width-1920*scale)/2+x*scale, box.y+(box.height-1080*scale)/2+y*scale];
-    if (await page.evaluate(() => navigator.maxTouchPoints > 0)) await page.touchscreen.tap(...target);
+    if (touchContexts.has(page.context())) await page.touchscreen.tap(...target);
     else await page.mouse.click(...target);
 }
 export async function clickId(page, screen, id) {
