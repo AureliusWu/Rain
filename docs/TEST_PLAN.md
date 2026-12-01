@@ -519,3 +519,7 @@ GitHub Actions 在 Windows runner 上运行原生 Ren'Py，测试和构建后从
 ## 2026-10-25 · 本轮续推复验（运行版保持）
 
 当前 v1.7.0；262项Python、作者资源验证与完整音频解码通过。当前四作版本为 Rain1.7.0 / Healing1.5.4 / NetLove1.1.1 / Circuit1.10.1，同源1268缓存与各自存档共同断网重开通过。刷新 quality-20261025 的冻结媒体目录与可试听页，保留历史审阅记录；新目录未冒用旧版人工意见。运行代码、文本、资产与公开包保持，未将历史Windows全套说成本轮重跑。实际范围与未验听感见 production/ACCEPTANCE-20261025.md 和 production/VERIFIED-DELIVERY-20261025.json。
+
+## 2026-12-01 · 离线更新检查
+
+`node --test tests/pwa-client.test.mjs tests/pwa-progress.test.mjs tests/pwa-downloads.test.mjs` 覆盖断网更新后核实完整旧缓存、首次安装失败时显示重试、未完成缓存仍显示下载状态。`npm run test:pwa` 从完整的网页候选验证断网重开、原生存档与更新。
