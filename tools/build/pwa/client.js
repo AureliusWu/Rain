@@ -146,7 +146,12 @@
                 registration.addEventListener('updatefound', () => watchWorker(registration.installing));
             }
             watchWorker(registration.installing); watchWorker(registration.waiting);
-            await registration.update();
+            try { await registration.update(); }
+            catch (error) {
+                // A fresh worker needs a successful download. An already
+                // active offline build can still prove its complete cache.
+                if (!registration.active) throw error;
+            }
             await check();
         } catch { status.textContent = '离线保存未完成；联网后可重试'; retryOffline.hidden = false; }
         finally { checking = false; retryOffline.disabled = false; }

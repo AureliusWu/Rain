@@ -60,7 +60,7 @@ jobs:
           python tools/production/validate_runtime.py --require-complete --report reports/full-media.json
           node scripts/vn-contract.mjs game/data/story.json
           node --test scripts/vn-creative.test.mjs scripts/vn-materials.test.mjs
-          node --test tests/pwa-progress.test.mjs tests/pwa-downloads.test.mjs
+          node --test tests/pwa-progress.test.mjs tests/pwa-downloads.test.mjs tests/pwa-client.test.mjs
           npm run test:pwa-downloads
           npm run test:history-input
           node scripts/vn-materials.mjs verify

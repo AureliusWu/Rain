@@ -4,7 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
-import {get, waitNative, clickId, startNarrative, verifyReadHistorySearch, verifyReadBookmarks, verifyPlayerHelp, visibleNarration} from './pwa-native-browser.mjs';
+import {get, waitNative, clickId, startNarrative, useTouchInput, verifyReadHistorySearch, verifyReadBookmarks, verifyPlayerHelp, visibleNarration} from './pwa-native-browser.mjs';
 
 const require = createRequire(import.meta.url);
 const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
@@ -220,6 +220,7 @@ try {
     await nested.close();
     const mobile = await browser.newContext({viewport:{width:412,height:915},isMobile:true,hasTouch:true,
         userAgent:'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36'});
+    useTouchInput(mobile);
     const mobilePage = await mobile.newPage();
     for (const size of [{width:412,height:915},{width:568,height:320},{width:844,height:390}]) {
         await mobilePage.setViewportSize(size);
