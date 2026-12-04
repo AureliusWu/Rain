@@ -44,7 +44,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install authoring dependencies
-        run: python -m pip install -r requirements-dev.txt
+        run: python -m pip install --require-hashes -r requirements-dev.lock.txt
       - name: Start-of-batch preflight
         run: python -m tools.preflight --require-clean
       - name: Validate graph, prose, assets, and generated scripts

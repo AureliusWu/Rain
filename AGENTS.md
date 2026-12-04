@@ -2,6 +2,7 @@
 
 - Follow `docs/PROJECT.md` and the user's AI Galgame execution document v1.0.
 - Use Ren'Py 8.5.3; never implement a custom VN runtime.
+- Install authoring dependencies from `requirements-dev.lock.txt` with Python 3.12. Regenerate it with `uv pip compile requirements-dev.txt --python-version 3.12 --universal --generate-hashes -o requirements-dev.lock.txt` when the dependency inputs change. Browser tooling uses Node.js 22 and `npm ci`.
 - Work on `main`; preserve user edits and history. No force push.
 - Keep story source in `game/data/story.json`; regenerate standard DSL with `python -m tools.compile_story` and runtime tests with `python -m tools.compile_tests`.
 - Keep source assets separate from game-ready assets; preserve prompt, source, license and checksum metadata.
