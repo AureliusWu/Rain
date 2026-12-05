@@ -20,12 +20,15 @@
 
 ## 开发与验证
 
-Ren’Py 8.5.3 / Python 3.12：
+游戏使用 Ren’Py 8.5.3。作者校验使用 Python 3.12，先在虚拟环境安装锁定依赖。Windows PowerShell 中先执行 `$env:PYTHONUTF8 = '1'`，让校验及其子进程以 UTF-8 读取游戏数据。
 
 ```bash
+python -m pip install --require-hashes -r requirements-dev.lock.txt
 python -m tools.preflight
 python -m tools.validate
 ```
+
+桌面包和 Web/PWA 使用同版 SDK。需要本地下载 SDK 时运行 `python -m tools.build.sdk`。浏览器回归使用 Node.js 22，请先运行 `npm ci` 和 `npx playwright install chromium`。完整命令见 [Windows CI](.github/workflows/game.yml) 和 [Web CI](.github/workflows/web.yml)。
 
 剧情唯一来源为 `game/data/story.json`；修改后按仓库现有工具重新编译故事、测试和平台发行包。
 
@@ -36,7 +39,7 @@ python -m tools.validate
 - 项目与制作约束：`docs/PROJECT.md`、`docs/production/VN-WORKFLOW-R1.md`。
 - 剧情事实源：`game/data/story.json`。
 - 资产与语音清单：`game/data/asset_manifest.json`、`game/data/voice_manifest.json`。
-- 当前发行与机器证据：GitHub Release 与 `docs/production/`。
+- 版本记录见 [CHANGELOG.md](CHANGELOG.md)，发行证据见 GitHub Release 与 `docs/production/`。
 - 创作方法：`docs/production/CREATIVE-PLAYBOOK.md`。
 
 README 不保存逐版本验收数字、历史工作流 run、四作共存流水或人工审阅清单；这些继续留在 `docs/`、Release 与 Git 历史中。任何未实际执行的真人听感、实体设备或创作审读都不能写成已通过。

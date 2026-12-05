@@ -16,6 +16,8 @@ tests/screenshots/
 .runtime/
 old-game/
 .venv/
+playwright-report/
+test-results/
 *.zip
 *.tar.bz2
 *.bak
