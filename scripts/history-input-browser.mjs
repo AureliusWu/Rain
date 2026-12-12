@@ -21,6 +21,12 @@ try {
         // Match SDL's document-level keypress default prevention. The official
         // Ren'Py HTML input isolates this event as well as keydown/keyup.
         window.engineKeypresses = 0;
+        window.engineButtonEvents = [];
+        for (const type of ['keydown', 'keypress', 'keyup']) {
+            document.addEventListener(type, event => {
+                if (event.target.id === 'historyQueryClear') engineButtonEvents.push(type);
+            });
+        }
         document.addEventListener('keypress', event => { engineKeypresses++; event.preventDefault(); });
         window.renpy_get = async () => [nativePanel.open, nativePanel.token, nativePanel.query];
         window.renpy_exec = async command => {
@@ -42,7 +48,20 @@ try {
     await page.waitForFunction(() => nativePanel.query === 'XYZahl');
     assert.equal(await page.evaluate(() => nativePanel.open), true);
     checks.push('real Latin keys, Backspace and Enter preserve the open panel');
-    await page.getByRole('button', {name:'清除关键词'}).click();
+    const clear = page.getByRole('button', {name:'清除关键词'});
+    for (const key of ['Enter', 'Space']) {
+        await input.fill('待清除');
+        await page.waitForFunction(() => nativePanel.query === '待清除');
+        await input.press('Tab');
+        assert.equal(await clear.evaluate(button => button === document.activeElement), true);
+        await clear.press(key);
+        assert.deepEqual(await page.evaluate(() => engineButtonEvents), []);
+        assert.equal(await input.inputValue(), '');
+        assert.equal(await input.evaluate(field => field === document.activeElement), true);
+        await page.waitForFunction(() => nativePanel.query === '');
+    }
+    checks.push('Tab then Enter or Space clears the query, returns focus and keeps keys out of SDL');
+    await clear.click();
     await page.waitForFunction(() => nativePanel.query === '');
     const ime = await page.context().newCDPSession(page);
     await ime.send('Input.imeSetComposition', {text:'出门', selectionStart:2, selectionEnd:2});

@@ -48,9 +48,11 @@
     queryInput.addEventListener('input', changedQuery);
     queryInput.addEventListener('compositionstart', () => { composing = true; });
     queryInput.addEventListener('compositionend', () => { composing = false; changedQuery(); });
-    queryInput.addEventListener('keydown', event => event.stopPropagation());
-    queryInput.addEventListener('keyup', event => event.stopPropagation());
-    queryInput.addEventListener('keypress', event => event.stopPropagation());
+    // The clear button needs native Enter/Space activation too. Keep the
+    // entire search form's keystrokes out of SDL's document-level handlers.
+    for (const type of ['keydown', 'keyup', 'keypress']) {
+        searchControls.addEventListener(type, event => event.stopPropagation());
+    }
     searchControls.addEventListener('submit', event => event.preventDefault());
     document.getElementById('historyQueryClear').addEventListener('click', () => {
         queryInput.value = ''; changedQuery(); queryInput.focus();
