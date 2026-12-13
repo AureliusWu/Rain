@@ -1,3 +1,7 @@
+## 网页配方与素材清单
+
+改动 `tools/build/web.py` 或 `tools/build/pwa/client.js` 后，按 LF 文本核对 `docs/production/REUSABLE-ASSETS.json` 对应的 SHA-256。运行 `node scripts/vn-materials.mjs verify` 和 `node scripts/vn-materials.mjs export .reuse-kit/pr7-review`。导出目录需为新目录。核实项目专用条目未导出。
+
 ## 回看搜索的键盘与触控操作
 
 运行 `npm run test:history-input`，用真实 Chromium 检查 Tab 移到清除按钮后分别按 Enter、空格。关键词应清空并同步给模拟原生桥，焦点返回输入框，文档级游戏按键处理器不应收到按钮事件。保留中文输入法组字、面板重开和延迟回写检查。

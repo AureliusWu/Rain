@@ -4168,13 +4168,13 @@
           "role": "recipe",
           "path": "tools/build/web.py",
           "encoding": "text-lf",
-          "sha256": "be5af0e2db0fd3068c712b2d572bbcb4f1a2130f1953e03bc83cd59910d3dd23"
+          "sha256": "5249bf193989d922ed648cb17fc326e506e968e0fa800a922b2c442eeae7f1d2"
         },
         {
           "role": "recipe",
           "path": "tools/build/pwa/client.js",
           "encoding": "text-lf",
-          "sha256": "386531f70b301f55971b2a1dc8e1d4044787a519ca6646ac68a00f0af3fc519a"
+          "sha256": "e5abbaed6ee26bcb4b45dd04d9f2cb92c3f8949b77ade1b991f0e96cf766d3bf"
         },
         {
           "role": "recipe",
