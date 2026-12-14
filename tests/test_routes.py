@@ -17,6 +17,26 @@ class RouteTests(unittest.TestCase):
         expected = self.story["expected_routes"]
         self.assertEqual(len(report["routes"]), expected)
 
+    def test_initial_state_requires_declared_json_types_before_traversal(self):
+        for name, value in (("truth_known", 0), ("trust", False), ("affection", 0.0)):
+            with self.subTest(name=name, value=value):
+                story = copy.deepcopy(self.story)
+                story["initial_state"][name] = value
+                report = enumerate_routes(story)
+                self.assertIn("Invalid initial state", report["errors"])
+                self.assertEqual(report["routes"], [])
+                self.assertEqual(report["reachable"], [])
+
+    def test_story_counts_and_schema_version_require_integers(self):
+        for key, value in (("schema_version", True), ("schema_version", 1.0),
+                           ("expected_routes", float(self.story["expected_routes"]))):
+            with self.subTest(key=key, value=value):
+                story = copy.deepcopy(self.story)
+                story[key] = value
+                report = enumerate_routes(story)
+                self.assertTrue(any(key in error for error in report["errors"]))
+                self.assertEqual(report["routes"], [])
+
     def test_missing_target_fails(self):
         self.story["nodes"][0]["next"] = "missing_label"
         self.assertTrue(any("missing target" in e for e in enumerate_routes(self.story)["errors"]))
