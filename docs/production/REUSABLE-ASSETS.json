@@ -4054,7 +4054,7 @@
           "role": "recipe",
           "path": "tools/story_model.py",
           "encoding": "text-lf",
-          "sha256": "6673033986abdd34c3b046e64470f48267d1a7202f8f04d342ccf66fc19895fe"
+          "sha256": "93a0b789bd02fc3186de5d6e7c30a0a0b40b621cf44812bf2c901f2840654994"
         },
         {
           "role": "recipe",
@@ -4120,7 +4120,7 @@
           "role": "recipe",
           "path": "tools/story_model.py",
           "encoding": "text-lf",
-          "sha256": "6673033986abdd34c3b046e64470f48267d1a7202f8f04d342ccf66fc19895fe"
+          "sha256": "93a0b789bd02fc3186de5d6e7c30a0a0b40b621cf44812bf2c901f2840654994"
         },
         {
           "role": "recipe",
@@ -4198,7 +4198,7 @@
           "role": "recipe",
           "path": "tools/story_model.py",
           "encoding": "text-lf",
-          "sha256": "6673033986abdd34c3b046e64470f48267d1a7202f8f04d342ccf66fc19895fe"
+          "sha256": "93a0b789bd02fc3186de5d6e7c30a0a0b40b621cf44812bf2c901f2840654994"
         },
         {
           "role": "recipe",
