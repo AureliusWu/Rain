@@ -1,3 +1,13 @@
+## 网页配方与素材清单
+
+改动 `tools/build/web.py` 或 `tools/build/pwa/client.js` 后，按 LF 文本核对 `docs/production/REUSABLE-ASSETS.json` 对应的 SHA-256。运行 `node scripts/vn-materials.mjs verify` 和 `node scripts/vn-materials.mjs export .reuse-kit/pr7-review`。导出目录需为新目录。核实项目专用条目未导出。
+
+## 回看搜索的键盘与触控操作
+
+运行 `npm run test:history-input`，用真实 Chromium 检查 Tab 移到清除按钮后分别按 Enter、空格。关键词应清空并同步给模拟原生桥，焦点返回输入框，文档级游戏按键处理器不应收到按钮事件。保留中文输入法组字、面板重开和延迟回写检查。
+
+用 `tests/test_web_build.py` 的 WebPackagingTests.fixture 和 add_pwa 生成测试页，显示安装、重试与历史搜索控件。在 320×180、320×568、412×915、568×320、844×390 和 1440×900 触摸视口核对面板边界、横向溢出和至少 44 像素高的输入框与清除按钮。完整版本仍需在实际 WASM 中检查离线重开。
+
 ## 窄屏网页验收
 
 完整 PWA 冒烟在 320×568、412×915、568×320 和 844×390 下核对原生启动、横屏提示和页面横向边界。320 像素下加载状态和输入面板应可见且不撑宽页面。
