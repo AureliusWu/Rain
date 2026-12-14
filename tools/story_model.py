@@ -55,9 +55,14 @@ def scene_lines(node):
 
 def validate_structure(story):
     errors = []
-    if story.get("schema_version") != 1:
+    if type(story.get("schema_version")) is not int or story["schema_version"] != 1:
         errors.append("Unsupported story schema_version")
-    if story.get("initial_state") != {"affection": 0, "trust": 0, "truth_known": False}:
+    if type(story.get("expected_routes")) is not int or story["expected_routes"] <= 0:
+        errors.append("Invalid expected_routes: positive integer required")
+    # JSON false, 0 and 0.0 compare equal in Python, but only integers have bounds.
+    initial = story.get("initial_state")
+    if (initial != {"affection": 0, "trust": 0, "truth_known": False}
+            or any(type(initial[key]) is not kind for key, kind in STATE_TYPES.items())):
         errors.append("Invalid initial state")
     nodes = story.get("nodes", [])
     ids = [n.get("id", "") for n in nodes]

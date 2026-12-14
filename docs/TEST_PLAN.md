@@ -533,3 +533,7 @@ GitHub Actions 在 Windows runner 上运行原生 Ren'Py，测试和构建后从
 ## 2026-12-01 · 离线更新检查
 
 `node --test tests/pwa-client.test.mjs tests/pwa-progress.test.mjs tests/pwa-downloads.test.mjs` 覆盖断网更新后核实完整旧缓存、首次安装失败时显示重试、未完成缓存仍显示下载状态。`npm run test:pwa` 从完整的网页候选验证断网重开、原生存档与更新。
+
+## 2026-12-14 · 路线输入边界
+
+使用内存副本将 truth_known 置为 0、trust 置为 false、affection 置为 0.0，并检查布尔或浮点版本号及浮点路线数。旧工具出现 1 次异常和 5 次误通过；现在 6 种输入均在遍历前返回错误及空路线。运行 `python -m unittest discover -s tests -p test_routes.py` 得到 20 项通过，`python -m tools.compile_story --check` 与 `python -m tools.compile_tests --check` 确认生成文件无需更新。
