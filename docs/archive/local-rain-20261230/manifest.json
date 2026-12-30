@@ -1,0 +1,238 @@
+{
+  "archive_date": "2026-12-30",
+  "base_commit": "14b095b80529356a7a8246892163e5e93fbdb333",
+  "bytes": 816082,
+  "count": 19,
+  "entries": [
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0-complete/MANIFEST.json",
+      "bytes": 92557,
+      "git_blob_sha1": "7fde83fc308a8541f8d8aa24143d37b691b23d08",
+      "original_path": ".reuse-kit/v1.1.0-complete/MANIFEST.json",
+      "sha256": "500512cf33437990de4728cf8209ba8f073c5f61dd059fe1815de602742fffb9",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0-complete/README.md",
+      "bytes": 453,
+      "git_blob_sha1": "29a5c94d24de10aca91bd0d165f7c03a056abfbf",
+      "original_path": ".reuse-kit/v1.1.0-complete/README.md",
+      "sha256": "fcb261f2ef5df3d826348af78ccfd518f31e79b50ce8c9133cab7eb1df0a637d",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0-complete/files/docs/production/REUSABLE-MATERIALS.md",
+      "bytes": 2920,
+      "git_blob_sha1": "ee5224bdd47fa98cb70a20ae90500f08aa062dfb",
+      "original_path": ".reuse-kit/v1.1.0-complete/files/docs/production/REUSABLE-MATERIALS.md",
+      "sha256": "0412f7c6d240f2a5624f64cb766496b0559cc30d550fc9f01f3577448f019811",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0-pwa-release/MANIFEST.json",
+      "bytes": 120559,
+      "git_blob_sha1": "4890b0ae59b200bb1635fd6a8fb2567330d21b2b",
+      "original_path": ".reuse-kit/v1.1.0-pwa-release/MANIFEST.json",
+      "sha256": "19067b8e764b47872ad57c819b08ee75dfb5f08da6cae8d2d7b0aa53e42131a5",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0-pwa-release/README.md",
+      "bytes": 453,
+      "git_blob_sha1": "29a5c94d24de10aca91bd0d165f7c03a056abfbf",
+      "original_path": ".reuse-kit/v1.1.0-pwa-release/README.md",
+      "sha256": "fcb261f2ef5df3d826348af78ccfd518f31e79b50ce8c9133cab7eb1df0a637d",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0-release/MANIFEST.json",
+      "bytes": 117070,
+      "git_blob_sha1": "d27465ce6b0cc8f3e6c1bbffab2a4c1f46f404e1",
+      "original_path": ".reuse-kit/v1.1.0-release/MANIFEST.json",
+      "sha256": "63170dbac4e07344812cb3a438b00d2f56987f5e9baf08fd098f278b8c0b4bed",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0-release/README.md",
+      "bytes": 453,
+      "git_blob_sha1": "29a5c94d24de10aca91bd0d165f7c03a056abfbf",
+      "original_path": ".reuse-kit/v1.1.0-release/README.md",
+      "sha256": "fcb261f2ef5df3d826348af78ccfd518f31e79b50ce8c9133cab7eb1df0a637d",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0/MANIFEST.json",
+      "bytes": 88438,
+      "git_blob_sha1": "2139e63fad94b057fb42532ce6ddfff9f172d18c",
+      "original_path": ".reuse-kit/v1.1.0/MANIFEST.json",
+      "sha256": "051e3022e5dadc788919ca726a2ac14bf8cac5a8093afc8adedd6db2f5d9b154",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0/README.md",
+      "bytes": 453,
+      "git_blob_sha1": "29a5c94d24de10aca91bd0d165f7c03a056abfbf",
+      "original_path": ".reuse-kit/v1.1.0/README.md",
+      "sha256": "fcb261f2ef5df3d826348af78ccfd518f31e79b50ce8c9133cab7eb1df0a637d",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/reuse-kit/v1.1.0/files/docs/production/REUSABLE-MATERIALS.md",
+      "bytes": 2920,
+      "git_blob_sha1": "ee5224bdd47fa98cb70a20ae90500f08aa062dfb",
+      "original_path": ".reuse-kit/v1.1.0/files/docs/production/REUSABLE-MATERIALS.md",
+      "sha256": "0412f7c6d240f2a5624f64cb766496b0559cc30d550fc9f01f3577448f019811",
+      "source": {
+        "contract_version": "1.1.0",
+        "declared_inventory_base": "192cd3438556364bf5125bd333a223f92ce81fbb",
+        "object_type": "historical_local_export_metadata"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/snapshots/autostash-5bf5f170/CHANGELOG.md",
+      "bytes": 44333,
+      "git_blob_sha1": "4bdaeb07e4e7f0d043b42b3d8794f82cdf73ea8e",
+      "original_path": "CHANGELOG.md",
+      "sha256": "1b8c6c517281441ad55e55469bb662b715d64c2feee8f9a69dfa69f88baeb853",
+      "source": {
+        "also_present_in_tree": null,
+        "object_id": "5bf5f170fe42dcd73ca4e43c2c72ce3aa8b7e5fa",
+        "object_type": "historical_autostash_commit"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/snapshots/autostash-5bf5f170/docs/DUAL_PLATFORM_V12.md",
+      "bytes": 5265,
+      "git_blob_sha1": "49c517a76dc83697a7831ee261f0b19a6f81d8d6",
+      "original_path": "docs/DUAL_PLATFORM_V12.md",
+      "sha256": "a1b3650035974bddbb9cfc30d7e8947fec01d132c514a77cdf8fbbdee15a3616",
+      "source": {
+        "also_present_in_tree": "8424cd4f134af24ebc124f091b603be50e1f329c",
+        "object_id": "5bf5f170fe42dcd73ca4e43c2c72ce3aa8b7e5fa",
+        "object_type": "historical_autostash_commit"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/snapshots/autostash-5bf5f170/docs/STATUS.md",
+      "bytes": 67746,
+      "git_blob_sha1": "5d0f80ea822546a6ea540bb66715f6cad17395ce",
+      "original_path": "docs/STATUS.md",
+      "sha256": "a6a0f81f564fc71e4588796bd6917e169db1766fc9345f976b51c5dbe70183d7",
+      "source": {
+        "also_present_in_tree": null,
+        "object_id": "5bf5f170fe42dcd73ca4e43c2c72ce3aa8b7e5fa",
+        "object_type": "historical_autostash_commit"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/snapshots/autostash-5bf5f170/docs/TEST_PLAN.md",
+      "bytes": 61990,
+      "git_blob_sha1": "c00fe05b8db92cb37442686899828d7736d3749f",
+      "original_path": "docs/TEST_PLAN.md",
+      "sha256": "98b0271426337b8385a91be460aaaf1246144159a39afec3927ef2d74338d7fb",
+      "source": {
+        "also_present_in_tree": null,
+        "object_id": "5bf5f170fe42dcd73ca4e43c2c72ce3aa8b7e5fa",
+        "object_type": "historical_autostash_commit"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/snapshots/autostash-5bf5f170/docs/WORK_CHECKPOINT.md",
+      "bytes": 12908,
+      "git_blob_sha1": "3ab022e6ff0ad73bd514c75cc474df1171f5bd63",
+      "original_path": "docs/WORK_CHECKPOINT.md",
+      "sha256": "ca733abbf226c44175f27cbc46fba0be89433b3b261829f3c9ff60352234f04a",
+      "source": {
+        "also_present_in_tree": "8424cd4f134af24ebc124f091b603be50e1f329c",
+        "object_id": "5bf5f170fe42dcd73ca4e43c2c72ce3aa8b7e5fa",
+        "object_type": "historical_autostash_commit"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/snapshots/autostash-5bf5f170/docs/evidence/v12-local-platforms.json",
+      "bytes": 17454,
+      "git_blob_sha1": "691a8f0ccbe9b6f653fec2d8b9bf954a29c033e1",
+      "original_path": "docs/evidence/v12-local-platforms.json",
+      "sha256": "fcac811c4ffd86d7b9d464f04c7af756e3e5c8e0ec6bba91e652ad0b564ab3ac",
+      "source": {
+        "also_present_in_tree": "8424cd4f134af24ebc124f091b603be50e1f329c",
+        "object_id": "5bf5f170fe42dcd73ca4e43c2c72ce3aa8b7e5fa",
+        "object_type": "historical_autostash_commit"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/snapshots/tree-8424cd4f/CHANGELOG.md",
+      "bytes": 46350,
+      "git_blob_sha1": "8759600fbfcc5db57634d9574455d95f43b9b110",
+      "original_path": "CHANGELOG.md",
+      "sha256": "3cb245ac7aa6876d3517757419f193265aa5447f7ae077d61f85282f9c6c80be",
+      "source": {
+        "object_id": "8424cd4f134af24ebc124f091b603be50e1f329c",
+        "object_type": "historical_tree"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/snapshots/tree-8424cd4f/docs/STATUS.md",
+      "bytes": 69758,
+      "git_blob_sha1": "fff33223edaa86cb6abb1f90a0682442150db4d8",
+      "original_path": "docs/STATUS.md",
+      "sha256": "f11de7648d2e3971de1ed226afce8606eb9997f86bc8b8935c74e7a270342b25",
+      "source": {
+        "object_id": "8424cd4f134af24ebc124f091b603be50e1f329c",
+        "object_type": "historical_tree"
+      }
+    },
+    {
+      "archive_path": "docs/archive/local-rain-20261230/snapshots/tree-8424cd4f/docs/TEST_PLAN.md",
+      "bytes": 64002,
+      "git_blob_sha1": "a5daa738abb97962f44f8444633f0091b9c92630",
+      "original_path": "docs/TEST_PLAN.md",
+      "sha256": "7697055296b1a8703e0ce2b5279fe2f5d4a39437919e1977fa0d9603929360a2",
+      "source": {
+        "object_id": "8424cd4f134af24ebc124f091b603be50e1f329c",
+        "object_type": "historical_tree"
+      }
+    }
+  ],
+  "historical_only": true,
+  "license_note": "Historical manifest license claims are retained as metadata, not a new grant or redistribution of any referenced assets. No referenced binaries, media, fonts or voices are included.",
+  "project": "Rain",
+  "schema": 1,
+  "scope": "Historical project maintenance records and reusable-material export metadata only, exact bytes."
+}
